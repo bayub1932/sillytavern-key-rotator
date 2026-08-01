@@ -1,0 +1,47 @@
+.simple-key-rotator-settings .inline-drawer-content {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.simple-key-rotator-settings textarea {
+  min-height: 130px;
+  resize: vertical;
+  font-family: var(--monoFontFamily, monospace);
+}
+
+.simple-key-rotator-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.simple-key-rotator-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.simple-key-rotator-status {
+  padding: 8px 10px;
+  border: 1px solid var(--SmartThemeBorderColor);
+  border-radius: 6px;
+}
+
+.simple-key-rotator-status[data-state="ready"] {
+  color: #8bd17c;
+}
+
+.simple-key-rotator-status[data-state="error"],
+.simple-key-rotator-warning {
+  color: #ff9b9b;
+}
+
+.simple-key-rotator-hint,
+.simple-key-rotator-warning {
+  display: block;
+  line-height: 1.45;
+}
