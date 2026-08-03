@@ -18,6 +18,27 @@
   flex-wrap: wrap;
 }
 
+.simple-key-rotator-profile-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto auto;
+  gap: 8px;
+  align-items: center;
+}
+
+.simple-key-rotator-profile-row select {
+  width: 100%;
+}
+
+@media (max-width: 600px) {
+  .simple-key-rotator-profile-row {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .simple-key-rotator-profile-row select {
+    grid-column: 1 / -1;
+  }
+}
+
 .simple-key-rotator-actions {
   display: flex;
   align-items: center;
