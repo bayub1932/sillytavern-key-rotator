@@ -19,3 +19,13 @@ test('normalizes invalid indexes and masks keys', () => {
   assert.equal(maskKey('sk-1234567890'), 'sk-1••••7890');
   assert.equal(maskKey('short'), '••••••••');
 });
+
+test('keeps rotation positions independent between profiles', () => {
+  const firstProfile = selectKey(['a1', 'a2'], 1);
+  const secondProfile = selectKey(['b1', 'b2', 'b3'], 0);
+
+  assert.equal(firstProfile.key, 'a2');
+  assert.equal(firstProfile.nextIndex, 0);
+  assert.equal(secondProfile.key, 'b1');
+  assert.equal(secondProfile.nextIndex, 1);
+});
